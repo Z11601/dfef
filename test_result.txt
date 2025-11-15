@@ -1,0 +1,3 @@
+URL: http://127.0.0.1:8000/api/products/
+状态码: 201
+响应内容: {"title":"测试商品无图片","description":"基础测试商品","price":"15.80","category":1,"contact_phone":"13900139000","contact_description":null,"condition":"good","trade_method":[],"trade_location":""}

@@ -1,0 +1,3 @@
+URL: http://127.0.0.1:8000/api/products/
+状态码: 201
+响应内容: {"title":"测试商品带图片","description":"带图片的测试商品","price":"25.50","category":1,"contact_phone":"13800138000","contact_description":null,"condition":"good","trade_method":[],"trade_location":""}
